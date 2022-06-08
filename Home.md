@@ -1,7 +1,7 @@
 # PyLOT Design Document 
 ```
 Author               : Abdelhak Marouane (GHRC)
-Stack-holders        : DAAC developers/ DAAC operators/ DAAC managersGit Repo        : TBD
+Stack-holders        : DAAC developers/ DAAC operators/ DAAC managers
 Product              : PycLoud Operations Tool (PyLOT)
 Topic                : Software Development / Scientific / Engineering
 Intended Audience    : Developers / Operators
